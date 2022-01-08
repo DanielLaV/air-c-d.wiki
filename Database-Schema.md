@@ -4,7 +4,6 @@
 | id | integer | not null, primary key |
 | username | string | not null, unique |
 | passwordHash | binary | not null |
-| location | string | not null |
 | created_at | timestamp | not null |
 
 ## Pet Owners
