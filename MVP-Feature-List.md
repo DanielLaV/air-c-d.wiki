@@ -15,3 +15,12 @@
 2. Logged in users can edit their own pets.
 3. Logged in users can delete their own pets.
 4. All users can see a sample of pets.
+
+## 4. Booking
+1. Logged in pet owners can show availability for their pets.
+2. Logged in users can book a pet for a time they are available.
+3. All users can view a pet's availability.
+
+## 5. Reviews
+1. All users can view reviews.
+2. Logged in users can leave reviews for pets they have rented.
